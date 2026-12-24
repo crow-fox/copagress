@@ -23,7 +23,7 @@
 	"dependencies": {
 		"@codemirror/lang-markdown": "^6.5.3",
 		"@codemirror/state": "^6.7.6",
-		"@codemirror/view": "^6.44.2",
+		"@codemirror/view": "^6.44.3",
 		"codemirror": "^6.0.2",
 		"kiso.css": "^1.2.5",
 		"preact": "^11.3.0",
